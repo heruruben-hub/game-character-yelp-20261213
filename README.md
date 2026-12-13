@@ -1,8 +1,8 @@
 # Later Never Came — A Chosen One's One-Star Review
 
-![make.fun competition](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153.svg)
-![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/heruruben-hub/game-character-yelp-20261213/rank.svg)
-![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/heruruben-hub/game-character-yelp-20261213/reward.svg)
+[![make.fun · u-azazex-your-game-character-s-one-line-yelp-review-d1c01153](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+[![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/heruruben-hub/game-character-yelp-20261213/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+[![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/heruruben-hub/game-character-yelp-20261213/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
 Entry for the make.fun competition "Your Game Character's One-Line Yelp
 Review of How You Play": one line of at most 199 characters, written as
